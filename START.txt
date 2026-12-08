@@ -1,0 +1,7 @@
+1. Extract the entire ZIP to a new folder.
+2. Install .NET 8 SDK (x64) and Visual Studio 2022 with .NET desktop development.
+3. Open RRC.sln, set RRC.Runner as startup project, press F5.
+4. Alternatively, from this folder: dotnet run --project RRC.Runner/RRC.Runner.csproj
+5. Use seed 42 and trace 5, or press Enter.
+The student's solution is RRC.Student/AdaptiveRequestPolicy.cs.
+The two absent private projects were removed from the solution only.
